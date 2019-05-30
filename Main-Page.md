@@ -1,5 +1,5 @@
-This is the page shown to users who **have not** logged in.
+This is the page shown to users when they first come to the website, and are not logged in.
 
-It is mainly advertising, with no app functionality besides log in and register
+It is mainly advertising, with no app functionality besides log in and register.
 
-![Main page sketch](https://i.imgur.com/PMUMjPS.png)
+![Main page](https://imgur.com/vt4uaJo)

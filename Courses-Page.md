@@ -1,6 +1,6 @@
 This is the page shown to users when they log in. It is a list of courses that they are enrolled for, and allows them to create new courses and enrol in existing courses.
 
-![Courses Page](https://i.imgur.com/OoiW7lk.png)
+![Courses Page](https://i.imgur.com/Xvr9GmB.png)
 
 This is the Enrolment list, it lists courses that are available to enrol in. Some courses require an enrolment key before they can be enrolled in.
 
